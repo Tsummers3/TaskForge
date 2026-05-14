@@ -1,0 +1,14 @@
+/Users/terrancesummers/Desktop/taskforge/api/target/debug/deps/serde-7faec71713a7e79a.d: /Users/terrancesummers/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/terrancesummers/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/terrancesummers/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/terrancesummers/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/terrancesummers/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/terrancesummers/Desktop/taskforge/api/target/debug/build/serde-d44cf6f7a9f5871a/out/private.rs
+
+/Users/terrancesummers/Desktop/taskforge/api/target/debug/deps/libserde-7faec71713a7e79a.rlib: /Users/terrancesummers/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/terrancesummers/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/terrancesummers/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/terrancesummers/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/terrancesummers/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/terrancesummers/Desktop/taskforge/api/target/debug/build/serde-d44cf6f7a9f5871a/out/private.rs
+
+/Users/terrancesummers/Desktop/taskforge/api/target/debug/deps/libserde-7faec71713a7e79a.rmeta: /Users/terrancesummers/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/terrancesummers/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/terrancesummers/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/terrancesummers/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/terrancesummers/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/terrancesummers/Desktop/taskforge/api/target/debug/build/serde-d44cf6f7a9f5871a/out/private.rs
+
+/Users/terrancesummers/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs:
+/Users/terrancesummers/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs:
+/Users/terrancesummers/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs:
+/Users/terrancesummers/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs:
+/Users/terrancesummers/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs:
+/Users/terrancesummers/Desktop/taskforge/api/target/debug/build/serde-d44cf6f7a9f5871a/out/private.rs:
+
+# env-dep:OUT_DIR=/Users/terrancesummers/Desktop/taskforge/api/target/debug/build/serde-d44cf6f7a9f5871a/out
